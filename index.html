@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" />
+    <link rel="icon" href="assets/orbit.svg" />
+    <meta name="robots" content="noindex,nofollow" />
+    <meta name="theme-color" content="#070b12" />
+    <link rel="preload" href="assets/atlas/0.webp" as="image" fetchpriority="high" />
+    <title>Путешествие за пределы Земли — Beyond Earth</title>
+    <link rel="stylesheet" href="css/fonts.css" />
+    <link rel="stylesheet" href="css/site.css?v=nav3" />
+    <link rel="stylesheet" href="css/home.css" />
+    <link rel="stylesheet" href="css/sections.css?v=nav3" />
+    <link rel="stylesheet" href="css/viewer.css" />
+    <link rel="stylesheet" href="css/lab.css" />
+    <link rel="stylesheet" href="css/routes.css?v=nav3" />
+    <script defer src="js/gsap.min.js"></script>
+    <script defer src="js/data.js"></script>
+    <script defer src="js/pages.js?v=nav3"></script>
+    <script defer src="js/globe.js"></script>
+    <script defer src="js/lab.js"></script>
+    <script defer src="js/home.js"></script>
+    <script defer src="js/routes.js?v=nav3"></script>
+    <script defer src="js/app.js?v=nav3"></script>
+    <script defer src="js/navigation.js?v=nav3"></script>
+  </head>
+  <body data-page="index">
+    <header></header>
+    <main>
+      <section class="dark" id="hero">
+        <div class="stars"></div>
+        <div class="field">
+          <div class="track-orbit" aria-hidden="true">
+            <svg viewBox="0 0 1200 1200" fill="none" stroke="currentColor">
+              <circle cx="600" cy="600" r="577" />
+              <circle cx="600" cy="600" r="565" stroke-dasharray="1 9" opacity=".55" />
+            </svg>
+          </div>
+          <button class="globes" aria-label="Рассмотреть модель в 3D" onclick="lab(active)"></button>
+          <button class="beacon" onclick="visit(active)"><b></b><span></span></button>
+        </div>
+        <div class="deck">
+          <div class="thumbs" role="group" aria-label="Маршрут"></div>
+        </div>
+      </section>
+      <section id="journal" aria-label="Бортовой журнал">
+        <div class="record-photo"></div>
+        <div class="record">
+          <div class="eyebrow">Бортовой журнал</div>
+          <div class="entry" aria-live="polite"></div>
+          <div class="pages">
+            <button class="circle" aria-label="Предыдущая запись" onclick="leaf(-1)"></button><span></span
+            ><button class="circle" aria-label="Следующая запись" onclick="leaf(1)"></button>
+          </div>
+        </div>
+      </section>
+      <section class="portal dark">
+        <div class="stars"></div>
+        <div class="reveal">
+          <div class="eyebrow">Карта орбит</div>
+          <h2>Солнечная<br /><i>система</i></h2>
+          <p>Если бы Земля была размером с виноградину, каким был бы Юпитер?</p>
+          <button class="pill" data-route="solar-system.html"
+            >Открыть карту
+            <svg
+              width="23"
+              height="22"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.6"
+            >
+              <path d="M4 20 20 4M4 4h16v16" /></svg
+          ></button>
+        </div>
+        <div class="orrery" aria-hidden="true"></div>
+      </section>
+      <section class="gallery" id="gallery">
+        <div class="row">
+          <div>
+            <div class="eyebrow">Снимки</div>
+            <h2>Космос <i>в кадре</i></h2>
+          </div>
+          <div class="actions">
+            <button class="circle" aria-label="Предыдущее фото" onclick="showGallery(-1)">←</button
+            ><small id="gcount"></small
+            ><button class="circle" aria-label="Следующее фото" onclick="showGallery(1)">→</button>
+          </div>
+        </div>
+        <div id="photos"></div>
+        <div class="photo-tools">
+          <button onclick="light(frame)">Открыть снимок</button>
+        </div>
+      </section>
+    </main>
+    <footer>
+      <button data-route="index.html">Beyond <i>Earth</i></button
+      ><button data-route="solar-system.html">Солнечная система</button><button data-route="universe.html">Тайны Вселенной</button
+      ><button data-route="exploration.html">Освоение космоса</button><button onclick="references()">Источники</button>
+    </footer>
+    <dialog aria-label="Просмотр"></dialog>
+  </body>
+</html>

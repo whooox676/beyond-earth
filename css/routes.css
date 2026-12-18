@@ -1,0 +1,1000 @@
+/* Солнечная система */
+#atlas {
+  padding: clamp(94px, 12vh, 148px) var(--pad) 44px;
+  background: radial-gradient(ellipse at 68% 52%, #132740, #050b14 75%);
+  display: grid;
+  grid-template-columns: 33% 63%;
+  grid-template-rows: auto auto;
+  gap: 0 4%;
+  align-content: center;
+}
+#atlas:after {
+  display: none;
+}
+.atlas-title h1 {
+  font-size: clamp(48px, 4.7vw, 87px);
+  line-height: 1;
+  margin: 0.25em 0 0.45em;
+}
+.atlas-title i {
+  font: italic 500 1.15em/0.95 var(--serif);
+  display: block;
+  letter-spacing: -0.05em;
+}
+.graph {
+  grid-column: 2;
+  grid-row: 1/3;
+  align-self: center;
+}
+#plot {
+  aspect-ratio: 880/668;
+  position: relative;
+}
+#plot button {
+  position: absolute;
+  translate: -50% -50%;
+  width: var(--size);
+  aspect-ratio: 1;
+  display: grid;
+  place-items: center;
+}
+#plot button:before {
+  content: '';
+  position: absolute;
+  inset: -8px;
+  border-radius: 50%;
+}
+#plot button:after {
+  content: '';
+  position: absolute;
+  inset: -5px;
+  border: 1px solid var(--fire);
+  border-radius: 50%;
+  opacity: 0;
+  transform: scale(0.75);
+  transition: 0.45s var(--ease);
+}
+#plot img {
+  width: 100%;
+  transition: 0.55s var(--ease);
+  animation: bob 5s var(--delay) ease-in-out infinite alternate;
+}
+@keyframes bob {
+  to {
+    transform: translateY(-3px);
+  }
+}
+#plot span {
+  position: absolute;
+  top: calc(100% + 4px);
+  font-size: clamp(12px, 1vw, 18px);
+  font-weight: 600;
+  white-space: nowrap;
+  line-height: 1.2;
+  text-shadow: 0 1px 5px #020711;
+  transition: 0.35s;
+}
+#plot .on img {
+  scale: 1.18;
+}
+#plot .on span {
+  translate: 0 7px;
+}
+#plot .on:after {
+  opacity: 1;
+  transform: none;
+}
+#plot ellipse {
+  transition: stroke 0.55s;
+}
+#plot ellipse.on {
+  stroke: #ff88549e;
+  stroke-width: 1.6;
+}
+#plot button:nth-of-type(3) span {
+  right: 0;
+}
+#plot button:nth-of-type(4) span,
+#plot button:nth-of-type(5) span {
+  top: auto;
+  bottom: calc(100% + 4px);
+}
+#plot button:nth-of-type(4).on span,
+#plot button:nth-of-type(5).on span {
+  translate: 0 -7px;
+}
+#plot button:nth-of-type(9) span {
+  right: 10%;
+}
+#atlas p {
+  font-size: clamp(12px, 0.95vw, 16px);
+  text-align: center;
+  margin: 14px auto 0;
+  color: #a8b7c8;
+}
+#objects button {
+  width: 100%;
+  padding: clamp(7px, 1.03vh, 16px) 1px;
+  border-top: 1px solid var(--line);
+  font-size: clamp(17px, 1.38vw, 26px);
+  font-weight: 560;
+  letter-spacing: -0.03em;
+  gap: 24px;
+  line-height: 1.46;
+}
+#objects small,
+#objects span {
+  font-size: clamp(12px, 0.9vw, 16px);
+  font-weight: 500;
+  letter-spacing: 0;
+  color: #b1bfce;
+}
+#objects span {
+  margin-left: auto;
+}
+#objects svg {
+  width: 19px;
+  opacity: 0.5;
+  transition: 0.4s;
+}
+#objects .on svg {
+  opacity: 1;
+  translate: 4px;
+}
+#objects .on,
+#plot .on,
+#objects .on small,
+#objects .on span {
+  color: var(--fire);
+}
+.to-scale {
+  font-size: 15px;
+  margin-top: 22px;
+  gap: 14px;
+}
+.to-scale span {
+  color: var(--fire);
+  font-size: 22px;
+}
+#compare {
+  display: grid;
+  grid-template-columns: 39% 57%;
+  gap: 4%;
+  align-items: center;
+  padding: clamp(64px, 11vh, 134px) 7vw;
+  background: #f0f1ee;
+}
+.comparison h2 {
+  max-width: 9ch;
+}
+.comparison label {
+  display: block;
+  color: var(--ink);
+  margin: 2.5em 0 0.7em;
+  letter-spacing: 0.08em;
+}
+#partner {
+  font: 600 19px var(--sans);
+  width: min(100%, 345px);
+  padding: 12px;
+  border: 1px solid #10182666;
+  border-radius: 8px;
+  color: var(--ink);
+  background: transparent;
+}
+#partner option {
+  background: var(--paper);
+}
+#ratio {
+  max-width: 37ch;
+  margin-bottom: 28px;
+  min-height: 5em;
+}
+.ruler {
+  background: #0b1524;
+  color: var(--white);
+  overflow: hidden;
+}
+.worlds,
+.sizes {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+}
+.worlds {
+  align-items: center;
+  height: min(34vw, 610px);
+  background-image:
+    linear-gradient(#c0d0e810 1px, transparent 1px), linear-gradient(90deg, #c0d0e810 1px, transparent 1px);
+  background-size: 25px 25px;
+  background-position: center;
+}
+.worlds div {
+  position: relative;
+  display: grid;
+  place-items: center;
+  aspect-ratio: 1;
+}
+.worlds div:before {
+  content: '';
+  position: absolute;
+  width: 100%;
+  height: 1px;
+  background: #d3d9e733;
+}
+.worlds img {
+  width: calc(var(--diameter) * 92%);
+  position: absolute;
+  transition: width 0.88s var(--ease);
+  max-width: none;
+}
+.worlds div[data-world='4'] img {
+  width: calc(var(--diameter) * 181.77%);
+  transform: rotate(-40deg);
+}
+.sizes {
+  border-top: 1px solid var(--line);
+  padding: 24px 0;
+  text-align: center;
+  gap: 12px 0;
+  font-size: clamp(16px, 1.45vw, 22px);
+  font-weight: 650;
+}
+.sizes small {
+  display: block;
+  color: #aebdcb;
+  font-size: clamp(12px, 1vw, 17px);
+  font-weight: 500;
+}
+.sizes > small {
+  grid-column: 1/-1;
+}
+[data-page='solar-system'] .feature {
+  background: #101d2d;
+  color: white;
+}
+[data-page='solar-system'] .feature .eyebrow {
+  color: #e3e9ee;
+}
+@media (max-width: 1100px) {
+  #objects button {
+    gap: 12px;
+  }
+  #plot span {
+    font-size: 11px;
+  }
+  #atlas {
+    grid-template-columns: 34% 64%;
+    gap: 0 2%;
+  }
+}
+@media (max-width: 890px) {
+  #atlas {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: stretch;
+    gap: 25px;
+    padding: 96px 6vw 56px;
+  }
+  .atlas-title h1 {
+    font-size: clamp(34px, 8.6vw, 66px);
+    margin: 0.3em 0 0;
+  }
+  .atlas-title i {
+    display: inline;
+  }
+  .graph {
+    order: 1;
+    width: min(100%, 615px);
+  }
+  .catalog {
+    order: 2;
+  }
+  #objects button {
+    padding: 11px 0;
+    gap: 24px;
+  }
+  #objects span {
+    font-size: 14px;
+  }
+  #compare {
+    grid-template-columns: 1fr;
+    padding: 64px 6vw;
+    gap: 32px;
+  }
+  .comparison h2 {
+    max-width: 100%;
+    font-size: clamp(38px, 7vw, 62px);
+  }
+  #ratio {
+    max-width: 100%;
+    min-height: 0;
+  }
+  #partner {
+    width: 100%;
+    max-width: none;
+  }
+  .worlds {
+    height: 61vw;
+  }
+}
+@media (max-width: 580px) {
+  #plot span {
+    font-size: 10px;
+  }
+  #plot button:nth-of-type(1) span {
+    right: 50%;
+    top: 120%;
+  }
+  #plot button:nth-of-type(2) span {
+    left: 60%;
+  }
+  #plot button:nth-of-type(3) span {
+    right: 12%;
+  }
+  #plot button:nth-of-type(8) span {
+    right: 100%;
+    top: 5%;
+  }
+  #plot button:nth-of-type(6) span {
+    left: 20%;
+  }
+  #plot button:nth-of-type(7) span {
+    right: 20%;
+  }
+  #plot button:nth-of-type(4) span {
+    right: -55%;
+  }
+  #atlas p {
+    margin: 20px auto 6px;
+  }
+  .sizes {
+    padding-block: 15px;
+  }
+}
+@media (max-width: 580px) {
+  #plot button:nth-of-type(1) span {
+    top: auto;
+    bottom: 115%;
+    right: auto;
+  }
+  #plot button:nth-of-type(1).on span {
+    translate: 0 -6px;
+  }
+  #plot button:nth-of-type(8) span {
+    right: 110%;
+  }
+  #plot button:nth-of-type(2) span {
+    left: 10%;
+  }
+  #plot button:nth-of-type(3) span {
+    right: -2%;
+  }
+}
+.worlds:has([data-world='4']) div {
+  scale: 0.86;
+}
+.worlds div {
+  transition: scale 0.7s var(--ease);
+}
+.worlds div:before {
+  display: none;
+}
+/* Наблюдения */
+.cosmos {
+  padding: 130px 7vw;
+  position: relative;
+  background: #04080e;
+}
+.cosmos:after {
+  background:
+    linear-gradient(90deg, #030b15f5, transparent 83%), linear-gradient(0deg, #030b1599, transparent 25%);
+}
+.cosmos .exposure,
+.cosmos .exposure img,
+.cosmos video,
+.mars-story .back {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  object-fit: cover;
+}
+.cosmos .exposure {
+  z-index: -3;
+  overflow: hidden;
+}
+.exposure img {
+  animation: drift 38s ease-in-out infinite alternate;
+}
+.cosmos .copy,
+.mars-story .copy {
+  width: min(48%, 780px);
+}
+.copy h1,
+.copy h2,
+.look h2 {
+  font-size: clamp(54px, 6.6vw, 124px);
+  margin: 0.33em 0;
+  letter-spacing: -0.06em;
+  line-height: 0.98;
+}
+.copy i {
+  display: block;
+  font: italic 500 1.15em/0.95 var(--serif);
+  letter-spacing: -0.047em;
+}
+.copy p,
+.look p {
+  font-size: clamp(16px, 1.26vw, 22px);
+  max-width: 43ch;
+  margin: 1.55em 0 1.85em;
+  line-height: 1.62;
+}
+.focus-link {
+  gap: 15px;
+  text-align: left;
+  justify-content: start;
+  font-size: clamp(15px, 1vw, 18px);
+  font-weight: 620;
+  letter-spacing: -0.015em;
+}
+.focus-link img {
+  width: clamp(56px, 4.7vw, 80px);
+  height: auto;
+  aspect-ratio: 1;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 1px solid #fff9;
+  transition: 0.55s var(--ease);
+}
+.focus-link:hover img {
+  transform: scale(1.13) rotate(-5deg);
+}
+.focus-link svg {
+  transform: rotate(-40deg);
+}
+.next,
+.origin {
+  position: absolute;
+  bottom: 40px;
+  font-size: clamp(14px, 1.15vw, 19px);
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+.next {
+  right: 7vw;
+  font-weight: 650;
+  letter-spacing: -0.015em;
+}
+.origin {
+  left: 7vw;
+}
+.origin small {
+  opacity: 0.85;
+}
+.next svg {
+  transform: rotate(90deg);
+  color: var(--fire);
+}
+#sky3 .next svg {
+  transform: none;
+}
+#sky0 {
+  background: black;
+}
+#sky0 .exposure {
+  width: 75%;
+  left: 33%;
+}
+#sky0 .exposure img,
+#sky0 video {
+  object-fit: contain;
+  animation: none;
+  z-index: auto;
+}
+#sky0:after {
+  background: linear-gradient(90deg, #060d18 0%, #02060d 23%, transparent 55%);
+}
+.pause {
+  width: 34px;
+  aspect-ratio: 1;
+  border-radius: 50%;
+  border: 1px solid #fff6;
+}
+.pause .play {
+  border-left-width: 8px;
+  border-block-width: 5px;
+}
+.pause b {
+  border-inline: 2px solid currentColor;
+  width: 7px;
+  height: 11px;
+}
+#sky1 {
+  justify-content: flex-end;
+  color: var(--ink);
+  background: var(--paper);
+}
+#sky1 .exposure {
+  width: 52%;
+}
+#sky1 .exposure img {
+  object-position: 55% 55%;
+}
+#sky1:after {
+  display: none;
+}
+#sky1 .copy {
+  width: 42%;
+}
+#sky1 .copy h2 {
+  font-size: clamp(44px, 5.9vw, 100px);
+}
+#sky1 .eyebrow {
+  color: #8e391d;
+}
+#sky1 button:hover,
+#sky1 [data-route]:hover {
+  color: #b43911;
+}
+#sky1 .origin {
+  color: white;
+  left: 4%;
+  text-shadow: 0 2px 6px black;
+}
+#sky2 {
+  align-items: flex-end;
+}
+#sky2:after {
+  background:
+    linear-gradient(28deg, #051323 4%, #061524cc 28%, transparent 68%),
+    linear-gradient(0deg, #071527cf, transparent 18%);
+}
+#sky3 .exposure {
+  width: 70%;
+  left: 30%;
+}
+#sky3:after {
+  background:
+    linear-gradient(90deg, #04080e 30%, transparent 75%), linear-gradient(0deg, #04080ef2, transparent 26%);
+}
+#sky3 .copy h2 {
+  font-size: clamp(46px, 6vw, 100px);
+}
+/* История */
+#story {
+  display: block;
+  background: radial-gradient(ellipse at 38% 36%, #192e42 0%, #060c14 67%);
+  padding: clamp(112px, 17vh, 208px) 7vw 0;
+}
+#story:after {
+  display: none;
+}
+#story h1 {
+  position: relative;
+  z-index: 2;
+  line-height: 1.6;
+}
+#event {
+  display: grid;
+  align-content: center;
+  min-height: max(430px, 62svh);
+}
+.moment {
+  grid-area: 1/1;
+  display: grid;
+  grid-template-columns: 46% 52%;
+  gap: 2%;
+  align-items: center;
+}
+.event-photo {
+  position: absolute;
+  right: var(--pad);
+  top: 15svh;
+  width: 43vw;
+  height: 63svh;
+  min-height: 380px;
+  display: grid;
+  grid-template-rows: minmax(0, 1fr) auto;
+  gap: 12px;
+}
+.event-photo img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: 50% 33%;
+}
+.event-photo small {
+  color: #b3bfce;
+  text-align: right;
+  font-size: clamp(11px, 0.87vw, 16px);
+}
+.event-photo small a {
+  text-decoration: underline;
+}
+.event-text {
+  padding: 24px 0;
+}
+.event-text .eyebrow {
+  font-size: clamp(15px, 1.28vw, 23px);
+  color: var(--fire);
+  letter-spacing: 0.04em;
+}
+.event-text .eyebrow:before {
+  display: none;
+}
+.event-text h2 {
+  font-size: clamp(52px, 5.8vw, 111px);
+  margin: 0.26em 0;
+  letter-spacing: -0.06em;
+}
+.event-text p {
+  color: #c6ceda;
+  max-width: 40ch;
+}
+.event-text .actions {
+  justify-content: start;
+  gap: 12px;
+  margin-top: 32px;
+}
+#timeline {
+  position: relative;
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  margin: 5vh 0 0;
+  padding-bottom: 38px;
+  border-top: 1px solid #ffffff55;
+}
+#timeline button {
+  position: relative;
+  padding-top: 24px;
+  font: 550 clamp(21px, 2.1vw, 44px) var(--sans);
+  letter-spacing: -0.042em;
+  color: #a6b0bd;
+}
+#timeline button:before {
+  content: '';
+  position: absolute;
+  top: -5px;
+  background: #a6b0bd;
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  transition: 0.35s;
+}
+#timeline .current {
+  color: var(--fire);
+}
+#timeline .current:before {
+  background: var(--fire);
+  box-shadow: 0 0 0 6px #ff855730;
+}
+.mars-story {
+  padding: 13vh 7vw;
+  min-height: 88svh;
+}
+.mars-story .back img {
+  object-position: 65% 58%;
+}
+.mars-story:after {
+  background: linear-gradient(90deg, #140a03e8, #190c0699 38%, transparent 79%);
+}
+#videos {
+  background: var(--ink);
+  color: white;
+  padding: 6vw;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 3vw;
+}
+#videos h2 {
+  grid-column: 1/-1;
+}
+#videos a {
+  font-size: clamp(14px, 1vw, 18px);
+  margin-top: 8px;
+}
+#videos a:hover {
+  color: var(--fire);
+}
+iframe {
+  border: 0;
+  width: 100%;
+  aspect-ratio: 16/9;
+}
+@media (min-width: 1440px) and (max-height: 840px) {
+  #story {
+    padding-top: 96px;
+  }
+  #event {
+    min-height: 520px;
+  }
+  .event-photo {
+    min-height: 485px;
+  }
+  .event-text h2 {
+    font-size: 74px;
+  }
+}
+@media (max-width: 980px) {
+  .cosmos {
+    padding-inline: 6vw;
+  }
+  .cosmos .copy {
+    width: 54%;
+  }
+  #sky1 .copy {
+    width: 45%;
+  }
+  #sky1 .exposure {
+    width: 50%;
+  }
+  .origin,
+  .next {
+    font-size: 14px;
+  }
+  .origin small {
+    font-size: 11px;
+  }
+  .origin {
+    left: 6vw;
+  }
+  .next {
+    right: 6vw;
+  }
+  #story {
+    padding-inline: var(--pad);
+  }
+  .event-photo {
+    height: 56vh;
+    top: 18vh;
+  }
+  .event-text h2 {
+    font-size: 46px;
+  }
+  #sky3 .copy h2 {
+    font-size: 5.7vw;
+  }
+}
+@media (max-width: 760px), (max-aspect-ratio: 4/5) {
+  .cosmos,
+  #sky1,
+  #sky2,
+  #sky3 {
+    flex-direction: column;
+    align-items: stretch;
+    justify-content: center;
+    gap: 20px;
+    padding: 0 0 38px;
+    min-height: auto;
+  }
+  .cosmos:is(#sky0, #sky1, #sky2, #sky3) .exposure {
+    position: relative;
+    inset: auto;
+    width: 100%;
+    aspect-ratio: 1.52;
+    height: auto;
+    order: -2;
+  }
+  .cosmos .origin,
+  .cosmos#sky1 .origin,
+  .cosmos .next {
+    position: static;
+    margin: 0 6vw;
+  }
+  .cosmos .origin {
+    order: -1;
+  }
+  .cosmos#sky1 .origin {
+    color: var(--ink);
+    text-shadow: none;
+  }
+  .cosmos#sky0 {
+    padding-top: 68px;
+    min-height: 100svh;
+    gap: 12px;
+  }
+  .cosmos#sky0 .exposure {
+    aspect-ratio: 1.93;
+  }
+  .cosmos#sky0 .exposure img,
+  .cosmos#sky0 video {
+    object-fit: cover;
+  }
+  .cosmos .copy,
+  #sky1 .copy,
+  .mars-story .copy {
+    width: auto;
+    padding: 0 6vw;
+    margin-top: 8px;
+  }
+  .cosmos:after,
+  #sky0:after,
+  #sky2:after,
+  #sky3:after {
+    display: none;
+  }
+  .cosmos .copy h1,
+  .cosmos .copy h2,
+  #sky1 .copy h2,
+  #sky3 .copy h2,
+  .mars-story .copy h2 {
+    font-size: clamp(39px, 10.5vw, 68px);
+    margin: 0.42em 0;
+  }
+  .cosmos .copy i {
+    display: inline;
+  }
+  .cosmos .copy p,
+  .mars-story .copy p {
+    max-width: 50ch;
+    font-size: 16px;
+    margin: 18px 0 22px;
+  }
+  .focus-link {
+    font-size: 14px;
+    gap: 10px;
+  }
+  .focus-link img {
+    width: 46px;
+  }
+  .cosmos .next {
+    margin-top: 12px;
+    justify-content: space-between;
+    border-top: 1px solid #ffffff44;
+    padding-top: 18px;
+  }
+  #sky1 .next {
+    border-color: #102c3533;
+  }
+  #story {
+    padding: 90px var(--pad) 0;
+  }
+  #event {
+    min-height: 0;
+    margin-top: 18px;
+  }
+  .moment {
+    display: flex;
+    flex-direction: column;
+    gap: 0;
+    align-items: stretch;
+  }
+  .event-photo {
+    position: relative;
+    inset: auto;
+    width: 100%;
+    height: clamp(195px, 33svh, 420px);
+    min-height: 0;
+    gap: 6px;
+  }
+  .event-text {
+    position: relative;
+    padding: 16px 0 0;
+  }
+  .event-text h2 {
+    font-size: clamp(35px, 8.2vw, 64px);
+    margin: 14px 0;
+  }
+  .event-text p {
+    font-size: clamp(15px, 3.8vw, 19px);
+    max-width: 54ch;
+    margin: 0 0 10px;
+  }
+  .event-text .actions {
+    display: none;
+  }
+  .event-text .eyebrow {
+    font-size: 13px;
+  }
+  #timeline {
+    margin-top: 28px;
+  }
+  #timeline button {
+    font-size: clamp(15px, 4.1vw, 24px);
+    padding-top: 14px;
+  }
+  .mars-story {
+    padding: 0 0 56px;
+    display: block;
+    min-height: auto;
+  }
+  .mars-story .back {
+    position: relative;
+    aspect-ratio: 1.3;
+    margin-bottom: 32px;
+  }
+  .mars-story:after {
+    display: none;
+  }
+  #videos {
+    grid-template-columns: 1fr;
+    padding: 64px 6vw;
+    gap: 22px;
+  }
+}
+#plot button:nth-of-type(2) span {
+  left: 105%;
+  top: 32%;
+}
+#plot button:nth-of-type(2).on span {
+  translate: 5px 0;
+}
+#sky1 .exposure img {
+  object-position: 72% 50%;
+}
+@media (min-width: 761px) and (min-aspect-ratio: 4/5) {
+  .cosmos {
+    scroll-margin-top: -64px;
+  }
+  #sky0 {
+    min-height: max(100svh, 660px);
+  }
+}
+.event-photo img[src*='sputnik'],
+.event-photo img[src*='apollo'] {
+  object-position: 50% top;
+}
+.event-photo img[src*='earthset'] {
+  object-position: center;
+}
+@media (max-width: 760px), (max-aspect-ratio: 4/5) {
+  #story {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: stretch;
+    min-height: auto;
+    padding-top: max(90px, 11svh);
+  }
+  .event-photo {
+    height: clamp(210px, 41svh, 470px);
+  }
+  #timeline {
+    margin-top: 22px;
+  }
+  #sky0 {
+    min-height: auto;
+  }
+}
+@media (min-width: 550px) and (max-width: 760px), (min-width: 550px) and (max-aspect-ratio: 4/5) {
+  .event-photo img[src*='sputnik'],
+  .event-photo img[src*='apollo'] {
+    object-position: center 9%;
+  }
+}
+#videos > div:first-child {
+  grid-column: 1/-1;
+}
+#videos .eyebrow {
+  color: var(--white);
+}
+.yt-player {
+  position: relative;
+  aspect-ratio: 16/9;
+  background: #080e16;
+}
+.yt-player button,
+.yt-player img,
+.yt-player iframe {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.yt-player .play-ring {
+  position: relative;
+  background: #0b1524ba;
+  width: 64px;
+}
+.yt-player button:hover .play-ring {
+  background: var(--fire);
+  color: var(--ink);
+  border-color: transparent;
+  scale: 1.07;
+}

@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" />
+    <link rel="icon" href="assets/orbit.svg" />
+    <meta name="robots" content="noindex,nofollow" />
+    <meta name="theme-color" content="#070b12" />
+    <title>Освоение космоса — Beyond Earth</title>
+    <link rel="stylesheet" href="css/fonts.css" />
+    <link rel="stylesheet" href="css/site.css?v=nav3" />
+    <link rel="stylesheet" href="css/home.css" />
+    <link rel="stylesheet" href="css/sections.css?v=nav3" />
+    <link rel="stylesheet" href="css/viewer.css" />
+    <link rel="stylesheet" href="css/lab.css" />
+    <link rel="stylesheet" href="css/routes.css?v=nav3" />
+    <script defer src="js/gsap.min.js"></script>
+    <script defer src="js/data.js"></script>
+    <script defer src="js/pages.js?v=nav3"></script>
+    <script defer src="js/globe.js"></script>
+    <script defer src="js/lab.js"></script>
+    <script defer src="js/home.js"></script>
+    <script defer src="js/routes.js?v=nav3"></script>
+    <script defer src="js/app.js?v=nav3"></script>
+    <script defer src="js/navigation.js?v=nav3"></script>
+  </head>
+  <body data-page="exploration">
+    <header></header>
+    <main>
+      <section class="dark" id="story">
+        <h1 class="eyebrow">Освоение космоса</h1>
+        <div id="event" aria-live="polite"></div>
+        <div id="timeline" role="group" aria-label="Годы полётов"></div>
+      </section>
+      <section class="feature reveal">
+        <img loading="lazy" src="assets/images/iss.webp" alt="Международная космическая станция над Землёй" />
+        <article>
+          <div class="eyebrow">Международная космическая станция</div>
+          <h2>Жизнь <i>на орбите</i></h2>
+          <p>
+            На МКС нельзя просто встать на беговую дорожку. Приходится пристёгиваться эластичными ремнями,
+            чтобы при каждом шаге не улетать к потолку. Посмотрите, как в невесомости тренируются, обедают и
+            выращивают растения.
+          </p>
+          <button class="pill" onclick="stationVideo()"><span class="play"></span>На борту МКС　00:49</button>
+        </article>
+      </section>
+      <section class="mars-story dark">
+        <div class="back">
+          <img
+            loading="lazy"
+            src="assets/images/rover.webp"
+            alt="Марсоход «Персеверанс» и вертолёт «Индженьюити»"
+          />
+        </div>
+        <div class="copy reveal">
+          <div class="eyebrow">Кратер Езеро</div>
+          <h2>Двое <i>на Марсе</i></h2>
+          <p>
+            В разреженном марсианском воздухе лопастям вертолёта пришлось вращаться в несколько раз быстрее,
+            чем на Земле. Инженеры планировали до пяти испытательных полётов. «Индженьюити» выполнил 72.
+          </p>
+          <button class="pill" onclick="findHelicopter()">Найти вертолёт</button>
+        </div>
+      </section>
+      <section class="feature reveal">
+        <img loading="lazy" src="assets/images/artemis.webp" alt="Ночной старт ракеты «Артемиды-1»" />
+        <article>
+          <div class="eyebrow">Будущие миссии</div>
+          <h2>К южному <i>полюсу Луны</i></h2>
+          <p>
+            В глубокие кратеры у полюсов Луны никогда не заглядывает Солнце. В вечной тени сохранился водяной
+            лёд. Участникам программы «Артемида» предстоит выяснить, как использовать эти запасы в долгих
+            экспедициях.
+          </p>
+          <a
+            class="text-btn"
+            href="https://www.nasa.gov/humans-in-space/artemis/"
+            target="_blank"
+            rel="noopener"
+            >Программа NASA ↗</a
+          >
+        </article>
+      </section>
+      <section id="videos">
+        <div>
+          <div class="eyebrow">Фильмы на YouTube</div>
+          <h2>Кинозал</h2>
+        </div>
+        <div>
+          <div class="yt-player">
+            <button onclick="playYoutube(this)" aria-label="Запустить экскурсию по МКС">
+              <img loading="lazy" src="assets/images/assembly.webp" alt="" /><span class="play-ring"
+                ><span class="play"></span
+              ></span>
+            </button>
+            <template
+              ><iframe
+                title="Экскурсия по МКС · NASA"
+                data-src="https://www.youtube-nocookie.com/embed/doN4t5NKW-k"
+                allow="autoplay"
+                allowfullscreen
+              ></iframe
+            ></template>
+          </div>
+          <a target="_blank" rel="noopener" href="https://www.youtube.com/watch?v=doN4t5NKW-k"
+            >Экскурсия по МКС · NASA ↗</a
+          >
+        </div>
+        <div>
+          <div class="yt-player">
+            <button onclick="playYoutube(this)" aria-label="Запустить фильм о Солнечной системе">
+              <img loading="lazy" src="assets/images/PIA17172.webp" alt="" /><span class="play-ring"
+                ><span class="play"></span
+              ></span>
+            </button>
+            <template
+              ><iframe
+                title="Солнечная система · National Geographic"
+                data-src="https://www.youtube-nocookie.com/embed/libKVRa01L8"
+                allow="autoplay"
+                allowfullscreen
+              ></iframe
+            ></template>
+          </div>
+          <a target="_blank" rel="noopener" href="https://www.youtube.com/watch?v=libKVRa01L8"
+            >Солнечная система · National Geographic ↗</a
+          >
+        </div>
+      </section>
+    </main>
+    <footer>
+      <button data-route="index.html">Beyond <i>Earth</i></button
+      ><button data-route="solar-system.html">Солнечная система</button><button data-route="universe.html">Тайны Вселенной</button
+      ><button data-route="exploration.html">Освоение космоса</button><button onclick="references()">Источники</button>
+    </footer>
+    <dialog aria-label="Просмотр"></dialog>
+  </body>
+</html>

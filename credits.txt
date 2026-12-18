@@ -1,0 +1,123 @@
+BEYOND EARTH  /  Источники и авторство
+
+Учебный проект. Изображения кадрированы и оптимизированы для экрана.
+Снимки и видеоматериалы NASA не означают одобрения проекта агентством.
+https://www.nasa.gov/nasa-brand-center/images-and-media/
+Параметры планет округлены. https://science.nasa.gov/solar-system/
+https://nssdc.gsfc.nasa.gov/planetary/factsheet/
+История МКС https://www.nasa.gov/international-space-station/
+
+Снимки и научные визуализации
+
+b112 — NASA https://images.nasa.gov/details/iss066e023536
+
+b134 — NASA https://images.nasa.gov/details/iss065e009308
+
+b139 — NASA https://images.nasa.gov/details/iss072e742575
+
+b34 — NASA https://images.nasa.gov/details/iss074e0089803
+
+b91 — NASA https://images.nasa.gov/details/iss043e059141
+
+GSFC_20171208_Archive_e000759 — NASA https://images.nasa.gov/details/GSFC_20171208_Archive_e000759
+
+PIA15160 — NASA/JPL-Caltech https://images.nasa.gov/details/PIA15160
+
+PIA00407 — NASA/JPL-Caltech https://images.nasa.gov/details/PIA00407
+
+PIA01492 — NASA/JPL-Caltech https://images.nasa.gov/details/PIA01492
+
+PIA18182 — NASA/JPL-Caltech https://images.nasa.gov/details/PIA18182
+
+PIA21345 — NASA/JPL-Caltech https://images.nasa.gov/details/PIA21345
+
+PIA22946 — NASA/JPL-Caltech https://images.nasa.gov/details/PIA22946
+
+PIA26595 — NASA/JPL-Caltech https://images.nasa.gov/details/PIA26595
+
+PIA17172 — NASA/JPL-Caltech https://images.nasa.gov/details/PIA17172
+
+PIA08370 — NASA/JPL-Caltech https://images.nasa.gov/details/PIA08370
+
+as17-148-22727 — NASA https://images.nasa.gov/details/as17-148-22727
+
+art002e009057 — NASA https://images.nasa.gov/details/art002e009057
+
+PIA23791_fig2 — NASA/JPL-Caltech https://images.nasa.gov/details/PIA23791
+
+apollo — NASA https://images.nasa.gov/details/as11-40-5903
+
+artemis — NASA https://images.nasa.gov/details/NHQ202211160028
+
+assembly — NASA https://images.nasa.gov/details/sts088-702-024
+
+earthset — NASA https://images.nasa.gov/details/art002e021283
+
+gagarin — ТАСС / Mos.ru, CC BY 4.0, кадрирование и изменение размера. https://www.mos.ru/news/item/136004073/ https://creativecommons.org/licenses/by/4.0/ https://commons.wikimedia.org/wiki/File:Космонавт_Юрий_Гагарин.jpg
+
+iss — NASA https://images.nasa.gov/details/s134e010144
+
+orion — NASA https://images.nasa.gov/details/art002e009567
+
+rover — NASA https://images.nasa.gov/details/PIA24542
+
+sputnik — NASA https://images.nasa.gov/details/S76-22361
+
+zarya — NASA https://images.nasa.gov/details/sts088-703-032
+
+black-still — NASA Goddard Space Flight Center / Jeremy Schnittman, визуализация, включая видео hole.mp4 https://svs.gsfc.nasa.gov/13326/
+
+m87 — EHT Collaboration (CC BY 4.0) https://cdn.eso.org/images/large/eso1907a.jpg
+
+hubble-m51 — NASA, ESA, S. Beckwith (STScI), Hubble Heritage Team (STScI/AURA) https://science.nasa.gov/wp-content/uploads/2023/04/m51-and-companion_0-jpg.webp
+
+smacs — NASA, ESA, CSA, STScI https://cdn.esawebb.org/archives/images/publicationjpg/weic2209a.jpg
+
+cliffs — NASA, ESA, CSA, STScI https://cdn.esawebb.org/archives/images/publicationjpg/weic2205a.jpg
+
+hubble-pillars — NASA, ESA, Hubble Heritage Team (STScI/AURA) https://science.nasa.gov/wp-content/uploads/2023/04/hubble_birthofstars_0-jpg.webp
+
+webb-crab — NASA, ESA, CSA, STScI, T. Temim (Princeton University) https://cdn.esawebb.org/archives/images/publicationjpg/weic2326a.jpg
+
+vela — NASA/CXC/University of Toronto/M. Durant et al. https://chandra.harvard.edu/photo/2013/vela/vela_lg.jpg
+
+Ролик «На борту МКС» смонтирован из съёмок NASA. Оригинальная инструментальная дорожка создана для проекта.
+https://images.nasa.gov/details/GRC-2020-CM-0152
+https://images.nasa.gov/details/Step_Inside_the_Station-4K-Clean
+https://images.nasa.gov/details/Plant_Habitat-04_Harvest
+
+YouTube · NASA и National Geographic
+https://www.youtube.com/watch?v=doN4t5NKW-k
+https://www.youtube.com/watch?v=libKVRa01L8
+Шрифты Cormorant Garamond, Manrope, Caveat — SIL OFL, см. assets/fonts.
+GSAP 3.13.0 © GreenSock. https://gsap.com/standard-license/
+
+Трёхмерные модели и карта
+
+Глобусы, их освещение, облачные тени, орбиты и маркеры — иллюстрации для наблюдений. Это не трансляция в реальном времени. Маркеры обозначают главы об экспедициях, а не координаты аппаратов.
+Текстуры поверхностей, облаков, колец и звёздного неба — Solar System Scope, CC BY 4.0. Карты адаптированы к WebGL и использованы для рендеринга иллюстраций.
+https://www.solarsystemscope.com/textures
+https://creativecommons.org/licenses/by/4.0/
+Огни городов — NASA Earth Observatory, Black Marble 2016. Яркость и цвет изменены для демонстрации ночной стороны.
+https://assets.science.nasa.gov/content/dam/science/esd/eo/images/imagerecords/144000/144898/BlackMarble_2016_3km.jpg
+
+Уточнения к снимкам. Полные подписи к материалам камер
+PIA00407 — NASA / JPL / USGS
+PIA15160 — NASA / Johns Hopkins University Applied Physics Laboratory / Carnegie Institution of Washington
+PIA23791 — NASA / JPL-Caltech, обработка Kevin M. Gill
+PIA26595 — данные NASA / JPL-Caltech / SwRI / MSSS, обработка Jackie Branc (CC BY)
+PIA22946 — данные NASA / JPL-Caltech / SwRI / MSSS, обработка Kevin M. Gill (CC BY)
+PIA21345, PIA17172, PIA08370 — NASA / JPL-Caltech / Space Science Institute
+PIA24542 — NASA / JPL-Caltech / MSSS
+
+Материалы для бортового журнала и истории полётов
+https://science.nasa.gov/moon/exploration/
+https://science.nasa.gov/mission/mars-2020-perseverance/
+https://science.nasa.gov/mission/mars-2020-perseverance/ingenuity-mars-helicopter/
+https://science.nasa.gov/mission/cassini/
+https://science.nasa.gov/mission/voyager/
+https://www.nasa.gov/mission/artemis-ii/
+https://www.nasa.gov/international-space-station/space-station-facts-and-figures/
+https://science.nasa.gov/universe/black-holes/anatomy/
+https://eventhorizontelescope.org/press-release-april-10-2019-astronomers-capture-first-image-black-hole
+https://science.nasa.gov/missions/cassini/nasas-cassini-data-show-saturns-rings-relatively-new/

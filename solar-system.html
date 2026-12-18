@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" />
+    <link rel="icon" href="assets/orbit.svg" />
+    <meta name="robots" content="noindex,nofollow" />
+    <meta name="theme-color" content="#070b12" />
+    <title>Солнечная система — Beyond Earth</title>
+    <link rel="stylesheet" href="css/fonts.css" />
+    <link rel="stylesheet" href="css/site.css?v=nav3" />
+    <link rel="stylesheet" href="css/home.css" />
+    <link rel="stylesheet" href="css/sections.css?v=nav3" />
+    <link rel="stylesheet" href="css/viewer.css" />
+    <link rel="stylesheet" href="css/lab.css" />
+    <link rel="stylesheet" href="css/routes.css?v=nav3" />
+    <script defer src="js/gsap.min.js"></script>
+    <script defer src="js/data.js"></script>
+    <script defer src="js/pages.js?v=nav3"></script>
+    <script defer src="js/globe.js"></script>
+    <script defer src="js/lab.js"></script>
+    <script defer src="js/home.js"></script>
+    <script defer src="js/routes.js?v=nav3"></script>
+    <script defer src="js/app.js?v=nav3"></script>
+    <script defer src="js/navigation.js?v=nav3"></script>
+  </head>
+  <body data-page="solar-system">
+    <header></header>
+    <main>
+      <section id="atlas" class="dark">
+        <div class="stars"></div>
+        <div class="atlas-title">
+          <div class="eyebrow">Интерактивная карта</div>
+          <h1>Солнечная <i>система</i></h1>
+        </div>
+        <div class="catalog">
+          <div id="objects"></div>
+          <button class="to-scale" data-route="#compare">Сравнить размеры <span>↓</span></button>
+        </div>
+        <div class="graph">
+          <div id="plot"></div>
+          <p>Размеры и расстояния на схеме условные</p>
+        </div>
+      </section>
+      <section id="compare">
+        <div class="reveal comparison">
+          <div class="eyebrow">Эксперимент</div>
+          <h2>В одном <i>масштабе</i></h2>
+          <label for="partner">Сравнить с Землёй</label>
+          <select id="partner"></select>
+          <p id="ratio" aria-live="polite"></p>
+          <button class="pill" id="more-about"></button>
+        </div>
+        <figure class="ruler reveal">
+          <div class="worlds">
+            <div></div>
+            <div></div>
+          </div>
+          <figcaption class="sizes"></figcaption>
+        </figure>
+      </section>
+      <section class="feature reveal">
+        <img loading="lazy" src="assets/images/earthset.webp" alt="Земля скрывается за лунным горизонтом" />
+        <article>
+          <div class="eyebrow">Спутник Земли</div>
+          <h2>Закат <i>Земли</i></h2>
+          <p>
+            6 апреля 2026 года экипаж «Артемиды-2» увидел из иллюминатора, как Земля скрылась за краем Луны.
+            Корабль огибал Луну, и на время его полёта над обратной стороной пропала радиосвязь с Землёй.
+          </p>
+          <button class="pill" onclick="detailsFor(1)">О Луне</button>
+        </article>
+      </section>
+    </main>
+    <footer>
+      <button data-route="index.html">Beyond <i>Earth</i></button
+      ><button data-route="solar-system.html">Солнечная система</button><button data-route="universe.html">Тайны Вселенной</button
+      ><button data-route="exploration.html">Освоение космоса</button><button onclick="references()">Источники</button>
+    </footer>
+    <dialog aria-label="Просмотр"></dialog>
+  </body>
+</html>
